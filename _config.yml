@@ -1,0 +1,6 @@
+title: Appremiere Training Focus
+description: 筋トレの最適休憩を提案するアプリ - サポート / プライバシーポリシー / 利用規約
+theme: jekyll-theme-cayman
+exclude:
+  - app-store/
+  - v1.0-submission-checklist.md
